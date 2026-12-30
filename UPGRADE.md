@@ -7,6 +7,7 @@ and published in the [documentation](https://phalcon-kit.github.io/docs/guides/m
 - [App layout changes](https://phalcon-kit.github.io/docs/guides/migrations/app-2/)
 - [App 4 changes](https://phalcon-kit.github.io/docs/guides/migrations/app-4/)
 - [Core 4 changes](https://phalcon-kit.github.io/docs/guides/migrations/core-4/)
+- [Phalcon 5.25 changes](https://phalcon-kit.github.io/docs/guides/migrations/phalcon-5-25/)
 - [Package/namespace changes](https://phalcon-kit.github.io/docs/guides/migrations/from-zemit/)
 - [Older REST resource changes](https://phalcon-kit.github.io/docs/guides/migrations/rest-0x/)
 

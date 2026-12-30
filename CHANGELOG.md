@@ -5,6 +5,14 @@ All notable changes to the Phalcon Kit App skeleton are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and releases follow [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Changed
+
+- Require Phalcon and matching IDE stubs `^5.25.0`; pin CI to the
+  checksum-verified Phalcon 5.25.0 archive and refresh the application lockfile.
+  See the Phalcon 5.25 migration guide.
+
 ## [4.2.0] - 2026-11-04
 
 ### Changed
