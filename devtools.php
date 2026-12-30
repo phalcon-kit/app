@@ -9,4 +9,4 @@ require_once __DIR__ . '/bootstrap.php';
 
 $config = new Config();
 
-return new Devtools($config->toArray());
+return (new Devtools($config->toArray()))->toArray();

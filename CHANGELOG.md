@@ -12,6 +12,12 @@ and releases follow [Semantic Versioning](https://semver.org/).
 - Require Phalcon and matching IDE stubs `^5.25.0`; pin CI to the
   checksum-verified Phalcon 5.25.0 archive and refresh the application lockfile.
   See the Phalcon 5.25 migration guide.
+- Return an array from `devtools.php`, which `phalcon/migrations` 5 requires and
+  3.x also accepts.
+
+### Security
+
+- Update `vlucas/phpdotenv` to 5.8.1.
 
 ## [4.2.0] - 2026-11-04
 
