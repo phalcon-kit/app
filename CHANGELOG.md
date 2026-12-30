@@ -14,6 +14,8 @@ and releases follow [Semantic Versioning](https://semver.org/).
   See the Phalcon 5.25 migration guide.
 - Return an array from `devtools.php`, which `phalcon/migrations` 5 requires and
   3.x also accepts.
+- Update PHPStan to 2.4, PHPUnit to 13.5, the Swoole IDE helper to 6.3, and the
+  pinned `setup-php` action to 2.41.0.
 
 ### Security
 
