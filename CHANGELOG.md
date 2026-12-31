@@ -5,21 +5,26 @@ All notable changes to the Phalcon Kit App skeleton are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and releases follow [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [4.3.0] - 2026-12-31
 
 ### Changed
 
 - Require Phalcon and matching IDE stubs `^5.25.0`; pin CI to the
   checksum-verified Phalcon 5.25.0 archive and refresh the application lockfile.
   See the Phalcon 5.25 migration guide.
-- Return an array from `devtools.php`, which `phalcon/migrations` 5 requires and
-  3.x also accepts.
+- Require Core `^4.3` and lock Core 4.3.0, and move the `dev-master` branch alias
+  to `4.3.x-dev`.
+- Move the migration runner to `phalcon/migrations` 5, remove its PHP 8.5 patch,
+  and return an array from `devtools.php`, which version 5 requires. Version 5
+  ignores `database.options`; see Core's Migration Runner Versions guide.
 - Update PHPStan to 2.4, PHPUnit to 13.5, the Swoole IDE helper to 6.3, and the
   pinned `setup-php` action to 2.41.0.
 
 ### Security
 
 - Update `vlucas/phpdotenv` to 5.8.1.
+- Update PHPMailer to 7.5.3, `nette/php-generator` to 4.2.7, and `nette/utils` to
+  4.1.7. `composer audit` reports no advisories.
 
 ## [4.2.0] - 2026-11-04
 
@@ -319,6 +324,7 @@ supported entrypoint and application configuration contracts from App 1.x.
 
 - Published the legacy application skeleton.
 
+[4.3.0]: https://github.com/phalcon-kit/app/compare/4.2.0...4.3.0
 [4.2.0]: https://github.com/phalcon-kit/app/compare/4.1.3...4.2.0
 [4.1.3]: https://github.com/phalcon-kit/app/compare/4.1.2...4.1.3
 [4.1.2]: https://github.com/phalcon-kit/app/compare/4.1.1...4.1.2
