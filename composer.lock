@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "be8f5e1df7dec7efe2e156539070a75c",
+    "content-hash": "4ea2a7d8247a0367c3950beff83d0ec4",
     "packages": [
         {
             "name": "docopt/docopt",
@@ -381,20 +381,21 @@
         },
         {
             "name": "phalcon-kit/core",
-            "version": "4.3.0",
+            "version": "4.3.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/phalcon-kit/core.git",
-                "reference": "ff0e6b7dcfe7b35f320f065b3c1cdd688fc6f053"
+                "reference": "0374274095cdcd0f5771ff62a44bc0f9fcf1c963"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/phalcon-kit/core/zipball/ff0e6b7dcfe7b35f320f065b3c1cdd688fc6f053",
-                "reference": "ff0e6b7dcfe7b35f320f065b3c1cdd688fc6f053",
+                "url": "https://api.github.com/repos/phalcon-kit/core/zipball/0374274095cdcd0f5771ff62a44bc0f9fcf1c963",
+                "reference": "0374274095cdcd0f5771ff62a44bc0f9fcf1c963",
                 "shasum": ""
             },
             "require": {
                 "docopt/docopt": "^1.0.6",
+                "ext-filter": "*",
                 "ext-intl": "*",
                 "ext-json": "*",
                 "ext-mbstring": "*",
@@ -420,6 +421,7 @@
                 "ext-gd": "*",
                 "ext-imagick": "*",
                 "ext-imap": "*",
+                "ext-openssl": "*",
                 "ext-redis": "*",
                 "ext-simplexml": "*",
                 "ext-sockets": "*",
@@ -455,6 +457,7 @@
                 "ext-bcmath": "*",
                 "ext-imagick": "*",
                 "ext-imap": "*",
+                "ext-openssl": "*",
                 "ext-redis": "*",
                 "ext-simplexml": "*",
                 "ext-sockets": "*",
@@ -559,8 +562,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-12-31T16:26:34+00:00",
-            "published-time": "2026-12-31T16:34:27+00:00"
+            "time": "2026-12-31T20:04:53+00:00",
+            "published-time": "2026-12-31T20:35:44+00:00"
         },
         {
             "name": "phpmailer/phpmailer",
@@ -1117,7 +1120,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2023-02-12T04:58:58+00:00"
+            "time": "2023-02-12T04:58:58+00:00",
+            "published-time": "2023-02-12T05:06:43+00:00"
         },
         {
             "name": "cweagans/composer-patches",
@@ -1184,7 +1188,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2025-10-30T23:44:22+00:00"
+            "time": "2025-10-30T23:44:22+00:00",
+            "published-time": "2025-10-31T01:21:00+00:00"
         },
         {
             "name": "nette/php-generator",
@@ -3477,16 +3482,16 @@
         },
         {
             "name": "squizlabs/php_codesniffer",
-            "version": "4.0.4",
+            "version": "4.0.5",
             "source": {
                 "type": "git",
                 "url": "https://github.com/PHPCSStandards/PHP_CodeSniffer.git",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96"
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/bbdc3d0532623e21838b7041a4364383a8126f96",
-                "reference": "bbdc3d0532623e21838b7041a4364383a8126f96",
+                "url": "https://api.github.com/repos/PHPCSStandards/PHP_CodeSniffer/zipball/015fb144fffd383ef6925a8dd9d676198547f482",
+                "reference": "015fb144fffd383ef6925a8dd9d676198547f482",
                 "shasum": ""
             },
             "require": {
@@ -3557,7 +3562,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2026-08-06T02:45:27+00:00"
+            "time": "2026-12-31T15:24:49+00:00",
+            "published-time": "2026-12-31T15:33:05+00:00"
         },
         {
             "name": "staabm/side-effects-detector",

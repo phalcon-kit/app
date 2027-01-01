@@ -5,6 +5,13 @@ All notable changes to the Phalcon Kit App skeleton are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and releases follow [Semantic Versioning](https://semver.org/).
 
+## [4.3.1] - 2027-01-01
+
+### Changed
+
+- Lock Core 4.3.2, which adds PHP 8.6 support, and update PHP_CodeSniffer to
+  4.0.5.
+
 ## [4.3.0] - 2026-12-31
 
 ### Changed
@@ -324,6 +331,7 @@ supported entrypoint and application configuration contracts from App 1.x.
 
 - Published the legacy application skeleton.
 
+[4.3.1]: https://github.com/phalcon-kit/app/compare/4.3.0...4.3.1
 [4.3.0]: https://github.com/phalcon-kit/app/compare/4.2.0...4.3.0
 [4.2.0]: https://github.com/phalcon-kit/app/compare/4.1.3...4.2.0
 [4.1.3]: https://github.com/phalcon-kit/app/compare/4.1.2...4.1.3

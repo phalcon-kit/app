@@ -59,7 +59,7 @@
     "phalcon/migrations": "^5.0.0",
     "phpstan/phpstan": "^2.4.1",
     "phpunit/phpunit": "^13.5.7",
-    "squizlabs/php_codesniffer": "^4.0.4",
+    "squizlabs/php_codesniffer": "^4.0.5",
     "swoole/ide-helper": "^6.3.3"
   },
   "suggest": {
